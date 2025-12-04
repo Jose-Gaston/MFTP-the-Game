@@ -1,0 +1,32 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio / Rider / IDE
+.vscode/
+.vs/
+*.csproj
+*.sln
+*.userprefs
+*.pidb
+*.unityproj
+
+# Unity packages & cache
+Library/PackageCache/
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.exe
+*.zip

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: e850aa12f0fe01e4c919272bf0871930
+  - enabled: 1
+    path: Assets/Scenes/Playing.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/Guide.unity
+    guid: 4f508b74abd98d84bba160cbe7f6543d
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: b0c50d6dd11235845b49fda9dbd4dc71
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/Coffee.unity
+    guid: 5400c010f386e73418badd2c2fab3d14
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/CoffeeDrinks.unity
+    guid: 9588fe7928bc372448324cb4f6ac2a5f
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/Desserts.unity
+    guid: abbd77cd8b7af784485e6a12f4de2a82
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/Merch.unity
+    guid: 73051debdf2e6694c9c57d4e2c42de5e
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/MoraKniv.unity
+    guid: 700d831efb9047b41b0a2726d1916893
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/RestaurantMenu.unity
+    guid: a12fcb2c5d10bfb4da55a8acd0723bd4
+  - enabled: 1
+    path: Assets/Scenes/MenuRestaurante/Snaps.unity
+    guid: 54ee3713cd3bbb24c8fa273355e57348
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 8eba8eb57a4a8e0448b6911850ec147d, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: fb1ec3733f82de648ae7e5876bd2c8f7, type: 2}
